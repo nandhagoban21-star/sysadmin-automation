@@ -10,3 +10,4 @@ echo " "
 echo "Memory usage in  bytes : " && free -h
 echo " "
 
+echo "CPU Load:" && nproc
